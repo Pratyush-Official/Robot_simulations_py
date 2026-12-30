@@ -29,7 +29,7 @@
     <link name="base_link">
         <visual>
             <geometry>
-                <mesh filename="/home/jeff/Downloads/Base.stl"
+                <mesh filename="/home/jeff/Robot_simulations_py/STL_Files/Robot_Arm/Base.stl"
                       scale="10 10 10"/>
             </geometry>
             <material name="base_grey"/>
@@ -42,7 +42,7 @@
         <visual>
             <origin xyz="0 0 -0.29622" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="/home/jeff/Downloads/2nd_Part.stl"
+                <mesh filename="/home/jeff/Robot_simulations_py/STL_Files/Robot_Arm/2nd_Part.stl"
                       scale="10 10 10"/>
             </geometry>
             <material name="blue"/>
@@ -55,7 +55,7 @@
         <visual>
             <origin xyz="0 0 -1.29622" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="/home/jeff/Downloads/3rd_Part.stl"
+                <mesh filename="/home/jeff/Robot_simulations_py/STL_Files/Robot_Arm/3rd_Part.stl"
                       scale="10 10 10"/>
             </geometry>
             <material name="orange"/>
@@ -68,7 +68,7 @@
         <visual>
             <origin xyz="0 0 -2.29622" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="/home/jeff/Downloads/4th_Part.stl"
+                <mesh filename="/home/jeff/Robot_simulations_py/STL_Files/Robot_Arm/4th_Part.stl"
                       scale="10 10 10"/>
             </geometry>
             <material name="green"/>
@@ -81,7 +81,7 @@
         <visual>
             <origin xyz="0 0 -3.09622" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="/home/jeff/Downloads/5th_Part.stl"
+                <mesh filename="/home/jeff/Robot_simulations_py/STL_Files/Robot_Arm/5th_Part.stl"
                       scale="10 10 10"/>
             </geometry>
             <material name="red"/>

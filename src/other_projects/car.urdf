@@ -1,0 +1,87 @@
+
+<?xml version="1.0"?>
+
+<robot name="simple_car">
+
+    <!-- BODY -->
+    <link name="base_link">
+        <visual>
+            <geometry>
+                <box size="0.4 0.25 0.08"/>
+            </geometry>
+            <material name="blue">
+                <color rgba="0.1 0.3 0.9 1"/>
+            </material>
+        </visual>
+    </link>
+
+
+    <!-- LEFT REAR WHEEL -->
+    <link name="left_wheel">
+        <visual>
+            <origin rpy="1.5708 0 0"/>
+            <geometry>
+                <cylinder radius="0.06" length="0.03"/>
+            </geometry>
+            <material name="red">
+                <color rgba="0.9 0.1 0.1 1"/>
+            </material>
+        </visual>
+    </link>
+
+
+    <!-- RIGHT REAR WHEEL -->
+    <link name="right_wheel">
+        <visual>
+            <origin rpy="1.5708 0 0"/>
+            <geometry>
+                <cylinder radius="0.06" length="0.03"/>
+            </geometry>
+            <material name="green">
+                <color rgba="0.1 0.8 0.2 1"/>
+            </material>
+        </visual>
+    </link>
+
+
+    <!-- FRONT MIDDLE WHEEL -->
+    <link name="front_wheel">
+        <visual>
+            <origin rpy="1.5708 0 0"/>
+            <geometry>
+                <cylinder radius="0.06" length="0.03"/>
+            </geometry>
+            <material name="yellow">
+                <color rgba="1 0.8 0.1 1"/>
+            </material>
+        </visual>
+    </link>
+
+
+    <!-- LEFT REAR JOINT -->
+    <joint name="left_wheel_joint" type="continuous">
+        <parent link="base_link"/>
+        <child link="left_wheel"/>
+        <origin xyz="-0.13 0.14 -0.02"/>
+        <axis xyz="0 1 0"/>
+    </joint>
+
+
+    <!-- RIGHT REAR JOINT -->
+    <joint name="right_wheel_joint" type="continuous">
+        <parent link="base_link"/>
+        <child link="right_wheel"/>
+        <origin xyz="-0.13 -0.14 -0.02"/>
+        <axis xyz="0 1 0"/>
+    </joint>
+
+
+    <!-- FRONT MIDDLE JOINT -->
+    <joint name="front_wheel_joint" type="continuous">
+        <parent link="base_link"/>
+        <child link="front_wheel"/>
+        <origin xyz="0.20 0 -0.02"/>
+        <axis xyz="0 1 0"/>
+    </joint>
+
+</robot>
